@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Book Your Box</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <script src="modernizr.custom.40753.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <p class="skipnavigation"><a href="#contentstart">Skip navigation</a></p>
+    <header>
+        <h1><a href="index.html"><img src="images/logo.png" width="659" height="165" alt="The Beat Box"></a></h1>
+    </header>
+    <nav class="sitenavigation">
+        <div class="navigation-menu-button">
+            <img src="images/menu.png" width="63" height="57" alt="Show navigation">
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="artists.html">Artists</a></li>
+            <li><a href="rentals.html">Studio Rates</a></li>
+            <li><a href="reserve.html">Book your box</a></li>
+        </ul>
+    </nav>
+    <article id="contentstart">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form action="results.html">
+                <fieldset class="contactinfo">
+                    <legend>Contact Information</legend>
+                    <label for="nameinput">
+                        Name
+                        <input type="text" name="name" id="nameinput" placeholder="First and last name" required>
+                    </label>
+                    <label for="emailinput">
+                        Email
+                        <input type="email" name="email" id="emailinput" placeholder="address@example.com" required>
+                    </label>
+                    <label for="phoneinput">
+                        Phone
+                        <input type="tel" name="phone" id="phoneinput" required>
+                    </label>
+                </fieldset>
+                <fieldset class="reserveinfo">
+                    <legend>Reservation Information</legend>
+                    <fieldset class="schedule">
+                        <legend>Schedule</legend>
+                        <label for="reservation-date">Date Needed</label>
+                        <input type="date" id="reservation-date" name="reservation-date" required>
+                        <label for="hours-needed">
+                            Hours Needed
+                            <select id="hours-needed" name="hours-needed" required>
+                                <option value="">Select hours</option>
+                                <option value="01">1-2</option>
+                                <option value="02">3-4</option>
+                                <option value="03">4+</option>
+                            </select>
+                        </label>
+                    </fieldset>
+                    <fieldset class="services">
+                        <legend>Services Needed</legend>
+                        <label for="room">
+                            <input type="checkbox" id="room" value="Recording room" name="service">
+                            Recording Room
+                        </label>
+                        <label for="producer">
+                            <input type="checkbox" id="producer" value="Producer" name="service">
+                            Producer
+                        </label>
+                        <label for="musicians">
+                            <input type="checkbox" id="musicians" value="House Musicians" name="service">
+                            House Musicians
+                        </label>
+                    </fieldset>
+                    <fieldset class="gigsize">
+                        <legend>How big is your gig?</legend>
+                        <label for="solo">
+                            <input type="radio" name="gig" id="solo" value="Solo" checked required>
+                            Solo Artist
+                        </label>
+                        <label for="band">
+                            <input type="radio" name="gig" id="band" value="Band">
+                            Band (2-8 people)
+                        </label>
+                        <label for="bigband">
+                            <input type="radio" name="gig" id="bigband" value="Big Band">
+                            Big Band (9-20 people)
+                        </label>
+                    </fieldset>
+                </fieldset>
+                <fieldset class="additionalinfo">
+                    <legend>Additional Information</legend>
+                    <label for="feedback">
+                        Feedback, special requests, or other information
+                        <textarea name="feedback" id="feedback" rows="4" cols="55"></textarea>
+                    </label>
+                </fieldset>
+                <fieldset class="submitbutton">
+                    <input type="submit" id="submit" value="Submit">
+                </fieldset>
+            </form>
+        </div>
+    </article>
+    <footer>
+        <p> 1289 Music Row Nashville, TN 37203 (615) 103-4474</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
